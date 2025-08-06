@@ -1,0 +1,20 @@
+# Developer Project Tool v2.0 Dependencies
+# Core dependencies for enhanced functionality
+
+# Logging and error handling
+colorama>=0.4.6  # For colored console output
+
+# YAML support for Docker compose validation
+PyYAML>=6.0
+
+# Type hints support (for Python < 3.9)
+typing-extensions>=4.0.0
+
+# Optional: For enhanced JSON parsing
+jsonschema>=4.0.0
+
+# Optional: For better terminal output
+rich>=13.0.0
+
+# Optional: For progress bars and spinners
+tqdm>=4.65.0 
